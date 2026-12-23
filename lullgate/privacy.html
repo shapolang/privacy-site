@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy for Lullgate</title>
+<style>
+  :root { color-scheme: light; }
+  body {
+    margin: 0; background: #F5F1E8; color: #10201C;
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 24px 80px; }
+  .mark { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 36px; }
+  .mark span { font-size: 20px; font-weight: 600; letter-spacing: -0.2px; }
+  .badge {
+    width: 36px; height: 36px; border-radius: 10px; background: #DCEFE8;
+    display: grid; place-items: center; color: #0B5A4C; font-weight: 700;
+  }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-size: 38px; line-height: 1.15; margin: 0 0 8px; font-weight: 500; }
+  .effective { color: #6C7A74; font-size: 14px; margin-bottom: 28px; }
+  h2 { font-size: 20px; margin: 34px 0 10px; }
+  p, li { color: #3B3E45; }
+  a { color: #0F7A67; }
+  .lead { font-size: 18px; color: #10201C; }
+  .card { background: #FFFDF8; border: 1px solid #E4DED2; border-radius: 18px; padding: 22px 24px; margin: 24px 0; }
+  code { font-size: 14px; background: #EDE8DB; padding: 1px 5px; border-radius: 5px; }
+  ul { padding-left: 20px; }
+  footer { margin-top: 48px; border-top: 1px solid #E4DED2; padding-top: 18px; color: #6C7A74; font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="mark"><div class="badge">L</div><span>Lullgate</span></div>
+  <h1>Privacy Policy for Lullgate</h1>
+  <div class="effective">Last updated: December 22, 2026 · App version 0.3.0</div>
+
+  <p class="lead">This Privacy Policy describes Our policies and procedures regarding privacy when You use the application Lullgate. We respect Your privacy and are committed to being transparent about how information is handled when You use the Application.</p>
+
+  <div class="card">
+    <strong>The short version.</strong> Lullgate has no account system, no ads, no analytics SDK and no backend server. The Application does not request the INTERNET permission. Your behaviors, pause history, focus log and settings stay in the Application's private storage on Your Device. Optional Lullgate Pro purchases are processed by Google Play, not by us.
+  </div>
+
+  <h2>Interpretation and Definitions</h2>
+  <p><strong>Interpretation.</strong> Words with capitalized initials have the meanings defined below. These definitions shall have the same meaning regardless of whether they appear in singular or plural.</p>
+  <p><strong>Definitions.</strong> For the purposes of this Privacy Policy:</p>
+  <ul>
+    <li><strong>Application</strong> refers to Lullgate, the software provided by Vela Foundry.</li>
+    <li><strong>Company</strong> (referred to as "We", "Us", or "Our") refers to Vela Foundry, the publisher of Lullgate.</li>
+    <li><strong>Device</strong> means any device that can run the Application, such as a smartphone or tablet.</li>
+    <li><strong>Personal Data</strong> means information that can identify an individual.</li>
+    <li><strong>Service</strong> refers to the Application.</li>
+    <li><strong>You</strong> means the individual using the Service.</li>
+  </ul>
+
+  <h2>Data Collection and Use</h2>
+  <p>We do not collect personal information from You. Lullgate has no account system, no analytics SDK, no advertising SDK, no crash-reporting SDK and no backend server, and the Application does not request the INTERNET permission. Information You create stays on Your Device.</p>
+  <p>The Application uses the following Android permissions and special accesses only on Your Device for the purposes described below:</p>
+  <ul>
+    <li><strong>Usage access</strong> — reads which app is in the foreground and that app's foreground time today so a pause card can appear before the apps covered by Your behaviors and so statistics can show opens, minutes and prevented counts. It does not read the content of Your screen, messages, keystrokes or files.</li>
+    <li><strong>Display over other apps</strong> — draws Lullgate's pause card and focus card over a guarded app, the optional small timer pill, and the preview in Settings. It does not show ads, imitate system warnings or intercept touches. The timer pill is off by default and ignores taps.</li>
+    <li><strong>Notifications</strong> (optional) — shows the ongoing protection notice required for background protection, including a focus-session end time, and lets You turn protection off from the notice. No marketing notifications and no sounds.</li>
+    <li><strong>Foreground service</strong> — keeps the foreground check alive while protection is on; stops when You turn protection off.</li>
+    <li><strong>Start at boot</strong> (optional, on by default) — restores protection after a restart only if You left protection on and "Resume after reboot" is enabled.</li>
+    <li><strong>Vibrate</strong> — light haptic feedback on pause buttons.</li>
+  </ul>
+  <p>Lullgate does not use an Accessibility service. You can turn Usage access and Display over other apps off at any time in Android Settings; the Application then stops guarding and tells You which permission is missing. The pause card is not a lock: Home, Recents, notifications and screen-off always leave it. Focus sessions and quiet hours are self-chosen friction and can always be ended in the Application.</p>
+
+  <h2>Lullgate Pro and Google Play Billing</h2>
+  <p>Lullgate 0.3.0 offers an optional Pro unlock sold through Google Play: a one-time lifetime purchase, or a yearly or monthly subscription. Google Play processes the payment and controls the purchase; Google's own privacy policy applies to that processing (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>). We never receive Your name, payment details or receipt.</p>
+  <p>To show prices and unlock Pro, the Application communicates with the Google Play Store app on Your Device through Google Play Billing and receives only the product You bought, the localized price shown by Google Play, and whether the purchase is active, pending or absent. The Application stores Your Pro status and subscription source in its private storage on Your Device so Pro keeps working offline. The Billing library's optional telemetry dependency and an unused location library are excluded from the build, so the installed Application contains no upload code and requests neither INTERNET nor ACCESS_NETWORK_STATE.</p>
+  <p>Subscription renewals, cancellations, refunds and payment-method changes are handled in Google Play → Payments &amp; subscriptions. If a subscription ends or a purchase is refunded, Pro ends when Google Play stops reporting it as active; the basic plan keeps working.</p>
+
+  <h2>Data Stored on Your Device</h2>
+  <p>Lullgate stores the following information in the Application's private storage on Your Device:</p>
+  <ul>
+    <li><strong>Behaviors</strong> You created: name, the app packages they cover (including the "all games" bundle marker), and the daily opens allowance.</li>
+    <li><strong>Pause history</strong>: time, app label and package name, outcome (prevented · stayed out / prevented · stepped away / went in), the reason You picked (if any), how long the card was shown, and the pass length granted.</li>
+    <li><strong>Focus log</strong>: start and end time and planned minutes for completed focus sessions.</li>
+    <li><strong>Settings</strong>: pause style, pass length, escalating wait, quiet hours window, pause note, resume-after-boot, floating timer and onboarding state.</li>
+    <li><strong>Pro status</strong>: whether Pro is active and which option it came from (lifetime, yearly, monthly, or founding supporter) — a cached copy of what Google Play reports for Your account.</li>
+  </ul>
+  <p>Android cloud backup and device-to-device transfer are disabled for Lullgate (<code>allowBackup="false"</code>, with data-extraction rules excluding everything), so this data is not copied to Google Drive or another device. The pause card shows lines such as "Continued 3× today · 12 min in app", "Behavior · Scrolling Instagram", "1 pass left today" and Your pause note; those numbers are computed on the phone from the history above and Android's own usage statistics. A behavior covers "all games" by asking Android whether the foreground app is classified as a game; no list of Your installed apps is collected or sent anywhere.</p>
+
+  <h2>Estimates and Counts</h2>
+  <p>"Prevented" counts every pause You resolved by closing the app or walking away instead of continuing. It is a record of Your own choices, not a measurement of unconsciousness. "Reclaimed" time is an estimate: each prevented open is valued at the average pass length You usually accept (or 2 minutes if You have not accepted one yet), and the Application labels both as estimates.</p>
+
+  <h2>Your Controls</h2>
+  <ul>
+    <li><strong>Export (Pro):</strong> Settings → Your data → Export as JSON opens Android's share sheet with a plain-text JSON copy of Your behaviors, settings, pause history and focus log. Nothing is exported unless You tap it.</li>
+    <li><strong>Delete:</strong> Settings → Your data → Delete everything removes behaviors, history, focus log and settings from the phone and turns protection off. It cannot be undone. A Pro purchase stays with Your Google Play account and is restored automatically the next time Google Play is reached.</li>
+    <li>Turning protection off stops the foreground service and its notice.</li>
+    <li>The optional in-app timer pill can be switched off at any time in Settings → General.</li>
+  </ul>
+
+  <h2>Data Sharing</h2>
+  <p>We do not sell or share Your personal information, and We do not receive Your behaviors, pause history, focus log or settings. Information collected by Google Play in connection with a Pro purchase is processed by Google in accordance with Google's privacy policy and applicable laws.</p>
+
+  <h2>Data Retention</h2>
+  <p>We do not maintain a database of users' personal information on a server. Local records remain in the Application's private storage on Your Device until You delete them in the Application, clear the app's data in Android Settings, or uninstall the Application. Purchase records and subscription status are retained and processed by Google Play under Google's policies.</p>
+
+  <h2>Children's Privacy</h2>
+  <p>Lullgate is a self-control tool for adults and older teens and is not directed at children under 13. We do not knowingly collect personal information from anyone. The Application does not collect personal data from any user.</p>
+
+  <h2>Security</h2>
+  <p>Your behaviors, pause history, focus log and settings stay in Android's app-private storage, which other apps cannot read. The Application has no network permission and no backend server, so it cannot send this data off Your Device. Google Play is responsible for maintaining the security of payment information it processes under its own policies.</p>
+
+  <h2>Health and Medical Disclaimer</h2>
+  <p>Lullgate is a wellbeing nudge. It is not a medical device and does not diagnose, treat or cure addiction or any other condition. If You feel Your phone use is harming Your health, talk to a qualified professional.</p>
+
+  <h2>Links to Other Websites</h2>
+  <p>This Application and this Policy may refer to third-party privacy policies and service information, including Google Play. We are not responsible for the privacy practices of external websites.</p>
+
+  <h2>Changes to This Privacy Policy</h2>
+  <p>We may update this Privacy Policy from time to time. Updates will be posted within the Application or on the store page with a new "Last updated" date. Material changes will be noted in the Application's release notes.</p>
+
+  <h2>Contact Us</h2>
+  <p>If You have any questions about this Privacy Policy, You can contact Us:</p>
+  <ul>
+    <li>By email: <a href="mailto:2661214319@qq.com">2661214319@qq.com</a></li>
+  </ul>
+
+  <footer>
+    Lullgate · A quieter gate before the apps that pull You in.<br>
+    This page is the public privacy policy for the Lullgate Android app (package <code>com.velafoundry.lullgate</code>), published by Vela Foundry.
+  </footer>
+</main>
+</body>
+</html>
