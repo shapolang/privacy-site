@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullgate — Foreground Service Demo</title>
+<style>
+  :root { color-scheme: light; }
+  body {
+    margin: 0; background: #F5F1E8; color: #10201C;
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 24px 80px; }
+  .mark { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 30px; }
+  .mark span { font-size: 20px; font-weight: 600; letter-spacing: -0.2px; }
+  .badge {
+    width: 36px; height: 36px; border-radius: 10px; background: #DCEFE8;
+    display: grid; place-items: center; color: #0B5A4C; font-weight: 700;
+  }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-size: 36px; line-height: 1.15; margin: 0 0 8px; font-weight: 500; }
+  .meta { color: #6C7A74; font-size: 14px; margin-bottom: 24px; }
+  video { width: 100%; max-width: 420px; height: auto; border-radius: 18px; border: 1px solid #E4DED2; background: #0E211D; display: block; margin: 0 auto 24px; }
+  .card { background: #FFFDF8; border: 1px solid #E4DED2; border-radius: 18px; padding: 20px 24px; margin: 20px 0; }
+  h2 { font-size: 19px; margin: 28px 0 10px; }
+  p, li { color: #3B3E45; }
+  a { color: #0F7A67; }
+  ol { padding-left: 22px; }
+  footer { margin-top: 44px; border-top: 1px solid #E4DED2; padding-top: 18px; color: #6C7A74; font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="mark"><div class="badge">L</div><span>Lullgate</span></div>
+  <h1>Foreground service demo</h1>
+  <div class="meta">Recorded on a real Pixel 7 (Android 17) with adb screenrecord · December 23, 2026</div>
+
+  <video controls playsinline preload="metadata">
+    <source src="fgs-special-use-demo.mp4" type="video/mp4">
+    <a href="fgs-special-use-demo.mp4">Download the demo video (MP4, 19 seconds)</a>
+  </video>
+
+  <p><a href="fgs-special-use-demo.mp4">Direct video file: fgs-special-use-demo.mp4</a></p>
+
+  <h2>What the video shows</h2>
+  <div class="card">
+    <ol>
+      <li>Lullgate opens with <strong>The gate</strong> off: no foreground service is running and there is no ongoing notice.</li>
+      <li>The user switches <strong>The gate</strong> on inside Lullgate. The foreground service (<code>specialUse</code>) starts immediately and the ongoing Android notification <em>"Lullgate is on — 1 behavior behind a pause"</em> appears in the notification shade.</li>
+      <li>The user leaves Lullgate, opens YouTube (a guarded app) from the launcher, and Lullgate draws its pause card over YouTube while Lullgate is not on screen.</li>
+      <li>The user taps <strong>Not now</strong>; the app returns Home.</li>
+      <li>Back in Lullgate, the pause is already recorded in Today (<strong>1 Pause · 1 Prevented</strong>) — the check ran while the user was in YouTube.</li>
+      <li>The user switches <strong>The gate</strong> off. The foreground service stops and the Lullgate notification is gone from the shade.</li>
+    </ol>
+  </div>
+
+  <h2>Why the service is needed and cannot be delayed</h2>
+  <p>Lullgate is a digital-wellbeing pause app. Android offers no callback when an arbitrary third-party app comes to the foreground, so while the user keeps protection on, the foreground service reads the foreground app package from UsageStatsManager about every 200 ms (750 ms while the screen is off). If a guarded app is detected and no pass is active, the service shows the user-configured pause card before the app can be used. If the service is not running, paused, or restarted only later by a batch job, guarded apps would open without the pause and the user's daily allowance and statistics would be wrong.</p>
+  <p>The task is visible to the user at all times through the persistent notification (with a Turn off action), the Home toggle, and the Quick Settings tile; it stops immediately when the user turns protection off or revokes Usage access or display-over-other-apps.</p>
+
+  <footer>
+    Lullgate · published by Vela Foundry · package <code>com.velafoundry.lullgate</code><br>
+    <a href="privacy.html">Privacy Policy</a>
+  </footer>
+</main>
+</body>
+</html>
