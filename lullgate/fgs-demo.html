@@ -32,11 +32,11 @@
 <main>
   <div class="mark"><div class="badge">L</div><span>Lullgate</span></div>
   <h1>Foreground service demo</h1>
-  <div class="meta">Recorded on a real Pixel 7 (Android 17) with adb screenrecord · December 23, 2026</div>
+  <div class="meta">Recorded on a real Pixel 7 (Android 17) with adb screenrecord · December 23, 2026 · 2 min 1 s, unedited single take</div>
 
   <video controls playsinline preload="metadata">
     <source src="fgs-special-use-demo.mp4" type="video/mp4">
-    <a href="fgs-special-use-demo.mp4">Download the demo video (MP4, 19 seconds)</a>
+    <a href="fgs-special-use-demo.mp4">Download the demo video (MP4, 2 minutes)</a>
   </video>
 
   <p><a href="fgs-special-use-demo.mp4">Direct video file: fgs-special-use-demo.mp4</a></p>
@@ -44,12 +44,14 @@
   <h2>What the video shows</h2>
   <div class="card">
     <ol>
-      <li>Lullgate opens with <strong>The gate</strong> off: no foreground service is running and there is no ongoing notice.</li>
-      <li>The user switches <strong>The gate</strong> on inside Lullgate. The foreground service (<code>specialUse</code>) starts immediately and the ongoing Android notification <em>"Lullgate is on — 1 behavior behind a pause"</em> appears in the notification shade.</li>
-      <li>The user leaves Lullgate, opens YouTube (a guarded app) from the launcher, and Lullgate draws its pause card over YouTube while Lullgate is not on screen.</li>
-      <li>The user taps <strong>Not now</strong>; the app returns Home.</li>
-      <li>Back in Lullgate, the pause is already recorded in Today (<strong>1 Pause · 1 Prevented</strong>) — the check ran while the user was in YouTube.</li>
-      <li>The user switches <strong>The gate</strong> off. The foreground service stops and the Lullgate notification is gone from the shade.</li>
+      <li><strong>Fresh start, no permissions granted.</strong> Lullgate opens on its welcome screen; the permissions step shows <em>Usage access — Needed</em>, <em>Display over other apps — Needed</em> and <em>Notifications — Optional</em>.</li>
+      <li><strong>Usage access consent.</strong> Tapping <em>Enable usage access</em> first opens Lullgate's in-app disclosure: what Usage access reads, how it is used, what it cannot read, that the data never leaves the phone and is not shared or sold, and that there is no internet permission, server, account, analytics SDK or advertising SDK. The user scrolls through it and taps <strong>Agree &amp; open settings</strong>; Android's Usage access screen opens, the switch is turned on, and returning shows <em>Granted</em>.</li>
+      <li><strong>Display-over-other-apps consent.</strong> Tapping <em>Allow display over other apps</em> first opens the dedicated overlay disclosure (pause/focus card, Settings Preview, optional timer pill; no ads, no system-warning imitation, no screen reading). <strong>Agree &amp; open settings</strong> opens Android's list, Lullgate is searched and selected, its switch is turned on (<em>Allowed</em>), and the user returns to Lullgate.</li>
+      <li><strong>Notifications.</strong> Allow notifications in the Android prompt; the permissions step then shows Granted / Granted / Allowed and <em>Choose behaviors</em> is available.</li>
+      <li><strong>User starts protection.</strong> On step 3 the user selects <em>YouTube Shorts</em> (YouTube installed) and taps <strong>Turn on protection</strong>. Home shows <em>The gate On — Watching 1 behavior</em>. The foreground service starts immediately and the ongoing notice <em>"Lullgate is on — 1 behavior behind a pause"</em> appears in the notification shade.</li>
+      <li><strong>Background task runs while Lullgate is not in front.</strong> The user leaves Lullgate and opens YouTube from the home screen. Lullgate draws its pause card over YouTube (countdown, "Paused before YouTube", Behavior · YouTube &amp; Shorts, Not now). The user taps <strong>Not now</strong>; the launcher returns.</li>
+      <li><strong>Result recorded.</strong> Back in Lullgate, Today already shows <strong>1 Pause · 1 Prevented · 0 Went in</strong> — the check ran while the user was inside YouTube.</li>
+      <li><strong>User stops protection.</strong> The user switches <em>The gate</em> off; the foreground service stops and the Lullgate notification is gone from the shade.</li>
     </ol>
   </div>
 
